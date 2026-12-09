@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89" laneChangeModel="LC2013"/>
+    <route id="r0" edges="W02n0_0 n0_02n1_0 n1_02E0"/>
+    <flow id="f0" type="car" route="r0" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r1" edges="E02n1_0 n1_02n0_0 n0_02W0"/>
+    <flow id="f1" type="car" route="r1" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r2" edges="S02n0_0 n0_02N0"/>
+    <flow id="f2" type="car" route="r2" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r3" edges="N02n0_0 n0_02S0"/>
+    <flow id="f3" type="car" route="r3" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r4" edges="S12n1_0 n1_02N1"/>
+    <flow id="f4" type="car" route="r4" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r5" edges="N12n1_0 n1_02S1"/>
+    <flow id="f5" type="car" route="r5" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+</routes>

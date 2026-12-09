@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <laneAreaDetector id="det_n1_02n0_0_0" lane="n1_02n0_0_0" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_n1_02n0_0_1" lane="n1_02n0_0_1" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_S02n0_0_0" lane="S02n0_0_0" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_S02n0_0_1" lane="S02n0_0_1" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_N02n0_0_0" lane="N02n0_0_0" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_N02n0_0_1" lane="N02n0_0_1" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_W02n0_0_0" lane="W02n0_0_0" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_W02n0_0_1" lane="W02n0_0_1" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_n0_02n1_0_0" lane="n0_02n1_0_0" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_n0_02n1_0_1" lane="n0_02n1_0_1" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_S12n1_0_0" lane="S12n1_0_0" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_S12n1_0_1" lane="S12n1_0_1" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_N12n1_0_0" lane="N12n1_0_0" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_N12n1_0_1" lane="N12n1_0_1" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_E02n1_0_0" lane="E02n1_0_0" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="det_E02n1_0_1" lane="E02n1_0_1" pos="0" endPos="299.00" freq="1" file="NUL" friendlyPos="true"/>
+</additional>

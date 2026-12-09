@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89" laneChangeModel="LC2013"/>
+    <route id="r0" edges="W02n0_0 n0_02n1_0 n1_02n2_0 n2_02n3_0 n3_02E0"/>
+    <flow id="f0" type="car" route="r0" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r1" edges="E02n3_0 n3_02n2_0 n2_02n1_0 n1_02n0_0 n0_02W0"/>
+    <flow id="f1" type="car" route="r1" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r2" edges="W12n0_1 n0_12n1_1 n1_12n2_1 n2_12n3_1 n3_12E1"/>
+    <flow id="f2" type="car" route="r2" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r3" edges="E12n3_1 n3_12n2_1 n2_12n1_1 n1_12n0_1 n0_12W1"/>
+    <flow id="f3" type="car" route="r3" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r4" edges="W22n0_2 n0_22n1_2 n1_22n2_2 n2_22n3_2 n3_22E2"/>
+    <flow id="f4" type="car" route="r4" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r5" edges="E22n3_2 n3_22n2_2 n2_22n1_2 n1_22n0_2 n0_22W2"/>
+    <flow id="f5" type="car" route="r5" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r6" edges="W32n0_3 n0_32n1_3 n1_32n2_3 n2_32n3_3 n3_32E3"/>
+    <flow id="f6" type="car" route="r6" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r7" edges="E32n3_3 n3_32n2_3 n2_32n1_3 n1_32n0_3 n0_32W3"/>
+    <flow id="f7" type="car" route="r7" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r8" edges="S02n0_0 n0_02n0_1 n0_12n0_2 n0_22n0_3 n0_32N0"/>
+    <flow id="f8" type="car" route="r8" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r9" edges="N02n0_3 n0_32n0_2 n0_22n0_1 n0_12n0_0 n0_02S0"/>
+    <flow id="f9" type="car" route="r9" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r10" edges="S12n1_0 n1_02n1_1 n1_12n1_2 n1_22n1_3 n1_32N1"/>
+    <flow id="f10" type="car" route="r10" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r11" edges="N12n1_3 n1_32n1_2 n1_22n1_1 n1_12n1_0 n1_02S1"/>
+    <flow id="f11" type="car" route="r11" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r12" edges="S22n2_0 n2_02n2_1 n2_12n2_2 n2_22n2_3 n2_32N2"/>
+    <flow id="f12" type="car" route="r12" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r13" edges="N22n2_3 n2_32n2_2 n2_22n2_1 n2_12n2_0 n2_02S2"/>
+    <flow id="f13" type="car" route="r13" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r14" edges="S32n3_0 n3_02n3_1 n3_12n3_2 n3_22n3_3 n3_32N3"/>
+    <flow id="f14" type="car" route="r14" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <route id="r15" edges="N32n3_3 n3_32n3_2 n3_22n3_1 n3_12n3_0 n3_02S3"/>
+    <flow id="f15" type="car" route="r15" begin="0" end="3600" vehsPerHour="400" departLane="best" departSpeed="max"/>
+</routes>
